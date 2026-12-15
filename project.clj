@@ -12,7 +12,7 @@
                               [:url "https://github.com/piotr-yuxuan"]]]
   :global-vars {*warn-on-reflection* true}
   :dependencies [[metosin/reitit-ring "0.11.0"]
-                 [aleph/aleph "0.9.12"]
+                 [aleph/aleph "0.9.13"]
                  [org.clojure/clojure "1.13.0-alpha12"]]
   :deploy-repositories [["clojars" {:sign-releases false
                                     :url "https://clojars.org/repo"
